@@ -7,6 +7,8 @@
 - 出力: <言語>/index.html・<言語>/privacy.html(css・画像はルートのものを ../ で参照)
 - App Store のバッジは badges/ の各言語のもの(Apple の公式。日本語はルートの既存のもの)
 - すべてのページに言語の切り替えと hreflang を入れる(日本語のページにも書き戻す)
+- 各言語のトップには、アプリ本体のその言語への対応が次のアップデートで公開予定である旨を出す(LANGS の notice)
+  アプリが対応したら notice と、このスクリプトの差し込みを外す
 日本語のページを直したら、texts.py の該当する文を合わせて直し、このスクリプトを流し直す。
 """
 import os
@@ -41,8 +43,9 @@ def alternates(page, prefix):
 
 
 def strip_inserted(html):
-    html = re.sub(re.escape(SWITCH_START) + ".*?" + re.escape(SWITCH_END) + r"\n?\s*", "", html, flags=re.S)
-    return re.sub(re.escape(ALT_START) + ".*?" + re.escape(ALT_END) + r"\n?\s*", "", html, flags=re.S)
+    # 前の字下げも一緒に消す(残すと流し直すたびに字下げが深くなる)
+    html = re.sub(r"[ \t]*" + re.escape(SWITCH_START) + ".*?" + re.escape(SWITCH_END) + r"\n?", "", html, flags=re.S)
+    return re.sub(r"[ \t]*" + re.escape(ALT_START) + ".*?" + re.escape(ALT_END) + r"\n?", "", html, flags=re.S)
 
 
 def insert(html, current, page, prefix):
@@ -64,6 +67,10 @@ def build(page, table):
         for source, targets in sorted(list(table.items()) + list(COMMON.items()), key=lambda kv: -len(kv[0])):
             html = html.replace(source, targets[i])
         html = html.replace('<html lang="ja">', f'<html lang="{lang["html"]}">')
+        if page == "index.html":
+            # アプリ本体のこの言語への対応は次のアップデートで公開予定(それまでは日本語のみ)
+            html = html.replace('<div class="container">',
+                                '<div class="container">\n        <p class="lang-notice">' + lang["notice"] + '</p>', 1)
         html = html.replace('href="styles.css"', 'href="../styles.css"')
         html = html.replace(f'src="{JA_BADGE}"', f'src="../badges/{lang["badge"]}"')
         html = re.sub(r'src="(?!\.\./|https?:)([^"]+\.(?:png|svg))"', r'src="../\1"', html)

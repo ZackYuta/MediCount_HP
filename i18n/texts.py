@@ -4,11 +4,11 @@
 """
 
 LANGS = [
-    {"dir": "en", "html": "en", "badge": "app-store-en-us.svg"},
-    {"dir": "pt-BR", "html": "pt-BR", "badge": "app-store-pt-br.svg"},
-    {"dir": "es-419", "html": "es-419", "badge": "app-store-es-mx.svg"},
-    {"dir": "zh-Hans", "html": "zh-Hans", "badge": "app-store-zh-cn.svg"},
-    {"dir": "ko", "html": "ko", "badge": "app-store-ko-kr.svg"},
+    {"dir": "en", "html": "en", "notice": "The English version of the app is coming in the next update. For now, the app is available in Japanese only.", "badge": "app-store-en-us.svg"},
+    {"dir": "pt-BR", "html": "pt-BR", "notice": "A versão do app em português chega na próxima atualização. Por enquanto, o app está disponível apenas em japonês.", "badge": "app-store-pt-br.svg"},
+    {"dir": "es-419", "html": "es-419", "notice": "La versión de la app en español llega en la próxima actualización. Por ahora, la app solo está disponible en japonés.", "badge": "app-store-es-mx.svg"},
+    {"dir": "zh-Hans", "html": "zh-Hans", "notice": "App 的简体中文版将在下次更新中推出。目前 App 仅提供日语版。", "badge": "app-store-zh-cn.svg"},
+    {"dir": "ko", "html": "ko", "notice": "앱의 한국어 버전은 다음 업데이트에서 나올 예정이에요. 지금은 일본어로만 쓸 수 있어요.", "badge": "app-store-ko-kr.svg"},
 ]
 
 # 両方のページに出る文
@@ -57,6 +57,12 @@ INDEX = {
         "<p>花粉症、过敏性鼻炎、哮喘等的用药计数与剩余量查看</p>",
         "<p>꽃가루 알레르기·알레르기 비염·천식 등의 사용 횟수 카운트와 잔량 확인</p>"],
     "<h2>最新情報</h2>": ["<h2>News</h2>", "<h2>Novidades</h2>", "<h2>Novedades</h2>", "<h2>最新消息</h2>", "<h2>새 소식</h2>"],
+    "<p>2026年11月　バージョン 4.00.00：毎日の通知（服薬リマインダー）・薬の並べ替え・ガイドを追加しました（無料）。家族の分も管理できるファミリーと、在庫切れの予測やウィジェットが使えるプロを追加しました（買い切り・サブスクなし）。くわしくは下の「バージョン 4.00.00 の新機能」をご覧ください。</p>": [
+        "<p>November 2026 — Version 4.00.00: Added daily reminders, medicine reordering and a guide (free). Also added Family, to manage your family’s medicines, and Pro, with a run-out forecast, widgets and more (one-time purchase, no subscription). See “What’s new in version 4.00.00” below for details.</p>",
+        "<p>Novembro de 2026 — Versão 4.00.00: lembretes diários, reordenação de medicamentos e guia (gratuitos). Também chegaram o Família, para gerenciar os medicamentos da família, e o Pro, com previsão de quando vai acabar, widgets e mais (compra única, sem assinatura). Veja “Novidades da versão 4.00.00” abaixo.</p>",
+        "<p>Noviembre de 2026 — Versión 4.00.00: recordatorios diarios, reordenar medicamentos y una guía (gratis). También llegan Familia, para gestionar los medicamentos de tu familia, y Pro, con pronóstico de cuándo se acabará, widgets y más (compra única, sin suscripción). Consulta “Novedades de la versión 4.00.00” más abajo.</p>",
+        "<p>2026年11月　版本 4.00.00：新增每日通知（用药提醒）、药品排序和指南（免费）。还新增了可管理家人用药的“家庭”，以及可使用用完日期预测、小组件等功能的 Pro（一次买断·无需订阅）。详情请见下方“版本 4.00.00 的新功能”。</p>",
+        "<p>2026년 11월　버전 4.00.00: 매일 알림(복약 알림)·약 순서 변경·가이드를 추가했어요(무료). 가족의 약도 관리할 수 있는 패밀리와, 소진일 예측·위젯 등을 쓸 수 있는 Pro도 추가했어요(한 번 구입·구독 없음). 자세한 내용은 아래 ‘버전 4.00.00의 새로운 기능’을 확인하세요.</p>"],
     "<p>2026年11月　バージョン 3.02.00：無料のバックアップと iPad に対応しました。</p>": [
         "<p>November 2026 — Version 3.02.00: Added free backup and iPad support.</p>",
         "<p>Novembro de 2026 — Versão 3.02.00: backup gratuito e suporte ao iPad.</p>",

@@ -247,3 +247,14 @@ footer {
     font-weight: bold;
     text-decoration: underline;
 }
+
+/* 各言語のページ: アプリ本体のその言語への対応は次のアップデートで公開予定 */
+.lang-notice {
+    margin: 0 0 16px;
+    padding: 10px 14px;
+    border-left: 4px solid #f5a623;
+    background: #fff7e6;
+    color: #5a4300;
+    border-radius: 4px;
+    font-size: 0.95em;
+}
